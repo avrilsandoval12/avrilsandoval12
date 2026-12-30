@@ -6,9 +6,9 @@ I'm a software developer from Argentina 🇦🇷 who loves turning ideas into we
 
 Frontend is where I have the most fun, probably because I also love design. I'm just as happy to jump into the backend and see a feature through from start to finish, though. At work, I've collaborated with international teams on enterprise-level applications. Here you'll find what I build outside of it.
 
-## 🚀 Something I've built
+## ✨ Something I'm working on
 
-🛒 **[E-commerce](https://github.com/avrilsandoval12/tw2-ecommerce)**: a full stack online store built with Angular, Express and Prisma.
+**[2027 Planner](https://github.com/avrilsandoval12/tw2-ecommerce)**:
 
 ## 💻 Technologies & tools
 
