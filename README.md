@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there! 👋 I'm Avril
 
-<!--
-**avrilsandoval12/avrilsandoval12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer | Frontend-focused**
 
-Here are some ideas to get you started:
+I'm a software developer from Argentina 🇦🇷 who loves turning ideas into web apps that feel good to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend is where I have the most fun, probably because I also love design. I'm just as happy to jump into the backend and see a feature through from start to finish, though. At work, I've collaborated with international teams on enterprise-level applications. Here you'll find what I build outside of it.
+
+## 🚀 Something I've built
+
+🛒 **[E-commerce](https://github.com/avrilsandoval12/tw2-ecommerce)**: a full stack online store built with Angular, Express and Prisma.
+
+## 💻 Technologies & tools
+
+**Frontend:** Angular · TypeScript · JavaScript · HTML · CSS  
+**Backend:** Node.js · Express · Python · Java · C# · .NET  
+**Databases:** PostgreSQL · MongoDB · SQL Server  
+**Tools & cloud:** AWS · Docker · Git · Jira
+
+## 🌱 Lately
+
+- 🎨 Starting a personal project as a brand and experience designer.
+- 🤖 Studying for the Claude Certified Architect – Professional exam.
+- 📚 Away from the keyboard, I'm usually drawing, reading fantasy or watching a good romance.
+
+## 🤝 Let's connect
+
+Have a role, a freelance project or just an idea you'd like to talk through? I'd love to hear from you!
+
+💼 [LinkedIn](https://www.linkedin.com/in/avril-sandoval) · 📧 [Email](mailto:avrilsandoval04@gmail.com)
