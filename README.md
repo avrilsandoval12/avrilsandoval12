@@ -19,7 +19,7 @@ Frontend is where I have the most fun, probably because I also love design. I'm 
 
 ## 🦋 Lately
 
-- 🎨 Starting a personal project as a brand and experience designer.
+- 🎨 Exploring brand and experience design through a new personal project.
 - 🪄 Studying for the Claude Certified Architect – Professional exam.
 - 📖 Away from the keyboard, I'm usually drawing, reading fantasy or watching a good romance.
 
