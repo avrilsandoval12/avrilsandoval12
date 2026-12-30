@@ -8,7 +8,7 @@ Frontend is where I have the most fun, probably because I also love design. I'm 
 
 ## ✨ Something I'm working on
 
-🗓️ **2027 Planner**: [one line about what it is and who it's for].
+🗓️ [**2027 Planner**](https://github.com/avrilsandoval12/justagirl-planner): I needed to get my life organised, but could never keep up with tracking my expenses. So I built a planner that keeps everything in one place, automatically tracks most of my spending and, best of all, is pink. 💗
 
 ## 💻 Technologies & tools
 
