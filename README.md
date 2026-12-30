@@ -13,7 +13,7 @@ Frontend is where I have the most fun, probably because I also love design. I'm 
 ## 💻 Technologies & tools
 
 **Frontend:** Angular · TypeScript · JavaScript · HTML · CSS  
-**Backend:** Node.js · Express · Python · Java · C# · .NET  
+**Backend:** Node.js · Python · Java · C# · .NET  
 **Databases:** PostgreSQL · MongoDB · SQL Server  
 **Tools & cloud:** AWS · Docker · Git · Jira
 
